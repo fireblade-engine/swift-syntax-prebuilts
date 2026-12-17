@@ -41,8 +41,8 @@ A workflow runs once a day and keeps two files up to date:
 The JSON has a stable address for tools:
 `https://raw.githubusercontent.com/fireblade-engine/swift-syntax-prebuilts/main/data/swift-org-prebuilts.json`
 
-Known limit: the list covers the address scheme SwiftPM uses from Swift 6.3 on. Swift 6.1 and 6.2 look prebuilts up
-differently and are not covered yet.
+SwiftPM changed where it looks twice: Swift 6.1 uses one manifest for all 6.1 releases, Swift 6.2 one manifest per
+release, Swift 6.3 and later one manifest per release and platform. The list covers all three.
 
 ## Status
 

@@ -29,17 +29,26 @@ awk -F'\t' '$4 == "found"' "$tmp/all.tsv" | while IFS=$'\t' read -r syntax swift
     macos_*|windows_*) ext=zip ;;
     *) ext=tar.gz ;;
   esac
-  manifest="$BASE/$syntax/$tag-$platform.json"
-  archive="$BASE/$syntax/$tag-$platform-MacroSupport.$ext"
-  # The manifest names the archive's SHA-256.
-  curl -sSfL --retry 3 -A "$UA" "$manifest" >"$tmp/manifest.json"
+  # Where SwiftPM looks depends on the Swift release; see list-swift-syntax-prebuilts.sh.
+  case $swift in
+    6.1|6.1.*) scheme="one manifest for all Swift 6.1 releases"
+      manifest="$BASE/$syntax/6.1-manifest.json"; archive="$BASE/$syntax/6.1-MacroSupport-$platform.$ext" ;;
+    6.2|6.2.*) scheme="one manifest per Swift release"
+      manifest="$BASE/$syntax/$tag-manifest.json"; archive="$BASE/$syntax/$tag-MacroSupport-$platform.$ext" ;;
+    *) scheme="one manifest per Swift release and platform"
+      manifest="$BASE/$syntax/$tag-$platform.json"; archive="$BASE/$syntax/$tag-$platform-MacroSupport.$ext" ;;
+  esac
+  # The manifest names the archive's SHA-256. Manifests shared by several platforms are fetched once.
+  cached="$tmp/manifest-$(printf '%s' "$manifest" | cksum | cut -d' ' -f1).json"
+  [ -s "$cached" ] || curl -sSfL --retry 3 -A "$UA" "$manifest" >"$cached"
   jq -c --arg swift "$swift" --arg tag "$tag" --arg syntax "$syntax" --arg platform "$platform" \
-     --arg manifest "$manifest" --arg archive "$archive" '
+     --arg manifest "$manifest" --arg archive "$archive" --arg scheme "$scheme" '
     .manifest.libraries[0] as $lib
+    | ($lib.checksum // ($lib.artifacts[] | select(.platform == $platform) | .checksum)) as $checksum
     | {swift: $swift, toolchainTag: $tag, swiftSyntax: $syntax, platform: $platform,
-       manifestURL: $manifest, archiveURL: $archive,
-       archiveSHA256: $lib.checksum, library: $lib.name}' \
-    "$tmp/manifest.json" >>"$tmp/entries.jsonl"
+       manifestScheme: $scheme, manifestURL: $manifest, archiveURL: $archive,
+       archiveSHA256: $checksum, library: $lib.name}' \
+    "$cached" >>"$tmp/entries.jsonl"
 done
 
 jq -s '{
