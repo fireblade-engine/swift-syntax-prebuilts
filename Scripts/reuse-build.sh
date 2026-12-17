@@ -1,12 +1,25 @@
 #!/usr/bin/env bash
-# Usage: reuse-build.sh <artifact name> <output dir>
-# Fetches the newest unexpired workflow artifact of that name built in this repository, so that a prebuilt is
-# built once and not again by the next run. Sets the step outputs name and found (true or false).
+# Usage: reuse-build.sh <artifact name> <output dir> <swift-syntax version> <manifest file> <archive file>
+# Makes sure a prebuilt is built once. In this order:
+#   1. Already in the release swift-syntax/<version>: takes the published files. A published prebuilt never changes.
+#   2. A workflow artifact of that name from an earlier run of this repository: takes the newest.
+#   3. Neither: the caller builds.
+# <output dir> receives <version>/<files>. Sets the step outputs name and found (true or false).
 # Needs GH_TOKEN (actions: read), GITHUB_REPOSITORY, GITHUB_REPOSITORY_ID, GITHUB_OUTPUT; curl, jq, unzip.
 # An artifact is only a time saver: verify-prebuilt.sh still checks its signature against certs/root.cer.
 set -euo pipefail
-name=$1 out=$2
+name=$1 out=$2 version=$3 manifest=$4 archive=$5
 echo "name=$name" >>"$GITHUB_OUTPUT"
+
+release="https://github.com/$GITHUB_REPOSITORY/releases/download/swift-syntax/$version"
+mkdir -p "$out/$version"
+if curl -sfL -o "$out/$version/$manifest" "$release/$manifest" \
+    && curl -sfL -o "$out/$version/$archive" "$release/$archive"; then
+  echo "already published: $release/$manifest"
+  echo "found=true" >>"$GITHUB_OUTPUT"
+  exit 0
+fi
+rm -f "$out/$version/$manifest" "$out/$version/$archive"
 api="https://api.github.com/repos/$GITHUB_REPOSITORY/actions/artifacts"
 auth=(-H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json")
 # Artifacts from forks are ignored: only runs of this repository hold the signing key.
