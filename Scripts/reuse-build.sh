@@ -6,7 +6,7 @@
 #   2. A workflow artifact of that name from an earlier run of this repository: takes the newest.
 #   3. Neither: the caller builds.
 # <output dir> receives <version>/<files>. Sets the step outputs name and found (true or false).
-# Needs GH_TOKEN (actions: read), GITHUB_REPOSITORY, GITHUB_REPOSITORY_ID, GITHUB_OUTPUT; curl, jq, unzip.
+# Needs GH_TOKEN (actions: read), GITHUB_REPOSITORY, GITHUB_REPOSITORY_ID, GITHUB_OUTPUT; curl, jq, python3 (or python).
 # An artifact is only a time saver: verify-prebuilt.sh still checks its signature against certs/root.cer.
 set -euo pipefail
 name=$1 out=$2 version=$3 manifest=$4 archive=$5
@@ -35,7 +35,9 @@ fi
 tmp=$(mktemp -d)
 curl -sSfL "${auth[@]}" -o "$tmp/artifact.zip" "$api/$id/zip"
 mkdir -p "$out"
-unzip -q -o "$tmp/artifact.zip" -d "$out"
+# Python, as in build-prebuilt.sh: Git Bash on the Windows runners has no unzip.
+python=$(command -v python3 || command -v python)
+"$python" -I -m zipfile -e "$tmp/artifact.zip" "$out"
 rm -rf "$tmp"
 echo "reused artifact $id ($name):"
 find "$out" -type f | sort

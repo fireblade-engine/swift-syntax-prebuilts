@@ -41,7 +41,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install tools
-        run: apt-get update && apt-get install -y jq python3 openssl curl unzip
+        run: apt-get update && apt-get install -y jq python3 openssl curl
       - name: Reuse an earlier build
         id: reuse
         shell: bash
