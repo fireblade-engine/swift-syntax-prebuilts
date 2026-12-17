@@ -1,0 +1,1457 @@
+{
+  "description": "swift-syntax prebuilts for macros that swift.org publishes. SwiftPM uses one only when the toolchain tag, the platform and the resolved swift-syntax version all match.",
+  "source": "https://download.swift.org/prebuilts/swift-syntax/<swiftSyntax>/<toolchainTag>-<platform>.json",
+  "count": 145,
+  "prebuilts": [
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "864284e8aa598d9c448bd556b6c820c42fd9aa005aa263f8398f515d9536f36b",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "33fe899f19b49651fa6099a7b500d03f1657242b7db9ac7016e8a5642d337a27",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "0bf34ef4eb008f882e91d136888fd9f578b8153780a13191c9ed587eaebd4ec1",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "707860f7614ef5a31626b8d12083e5681ebb571fd71f76a4d2c2c4834e9dde28",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "cb866042597a2c67b0284bcfdd3bb6fa732b1883a4c25ef345bb0ee5e7f6b5b9",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "631131b0d4f13f0cf997eb3387485b0cf95df75b6ebf4871cdee9a62db301ca1",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "e0d55085d6e67f934580cf888c58806b7d3bcdaee0e64fd79805b25537b84661",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "54d9e30bb6426e64c5a0b0d05ccd4497433cc18c1ef22fc626596563be9688e7",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "c28477c2186ac6ef6a33a5a4cee718c599882a88cd563f26971f55355f8c7d6d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "42bd446511b72872662a9ebc6a2d7815a31e742b0c2a108d0d4fd8e25351fb48",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "a990f193dd287381e87896b9af6fc8e086f17928be8214cb93c890623727a16f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "d86018db35649d48f7b56e38b95282b5ed8bac83dbc4a1a314eaa4601364c2ae",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "8076d3d37724ae86989140eec4a841173e48902dfdaf1cd273e139151c46a256",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "20a3c4f5d346f2a7a0642424dd22288ea1961cb233bbb697334ccf2971c651cd",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "653fff3162ab671fb0ddd8bf0cf9c634c38654b4b52773dbd700ce3925824eae",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "1267de62d886b9198f4d7d904d40fec5967e7fee01444b5c51ba71bd72d6d2c0",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "b7409ebb095a704e017bc2fb4f61e884f57617cedc315c9679b926f5f0bb2299",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "673ae8caa11f98c641d46d7ae3b8f33907d1618ad1361a6927a4b6117c27b8eb",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "48ed30c518abe76316454bec2198a37f815191e70d4b3332a66b6b81b4ffe11e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b90d0e16be914757dceb001be1802d25a2fdeedcc8721fa923416c8de1cb737a",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "86fc3f2efa354fa299c80dc9797e974d8e4a8ccec8d42f6dbc6022af79b60008",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "a1ebab7f0d9cf669827f9a8bf7423a38b39bbfc502b192ea97286709e2d1e22a",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "11637f8a5728fe09dcea7501fc151080b3ae53665fac8bbc7a0f56f358aecee8",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "232047b14af3214bbc6b7fde46c26bb44c98d07f2153910342ac79c98f187639",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "e52a89de9aa075d71a2ba05e0b62198cf1bc6e1e27403bc2d7f8bedad8f66274",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.1-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "3fa663e77ddbb6807d8c11b58b30be9a5bae9a9a2ab3332c73fc2c4bc1b5f07d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "8247b8761a382f44bbf24748998f5368b6b5472ce6dd9055fdaee776c5fad98e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "96905855a561fed48ff75e7245f8816aad369b572417ec57440a045c9bd1f800",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "b49e728ab28a99ff7804c69dc83bb44131f0054dcc51198f8f4a0900be2a6567",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "13e9b9c57d8929e0be75c6c37deaa03c31766790ae1cefad437e81230aef82e2",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "00e0d20ac9ce8b7d232895e03c857ee8c70fbaee54bef0e87e5b51c068c7832d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "07575e6d9afcefad39f36a390372aaae7927409cacb9a38f4fe21bee9f37601f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "e08d773c8fba312912a53f637911b4aa81142d93e68823dcaaa360cb71f084de",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "14286fe07591db312f124b8c33f1cfb6a5d3fc6c589f97f5ee2d078fe48992a5",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "519e8178f48d63910e905bd758d0de63931df0931a3e19b7cf0dc62424d797fc",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "d9ddd73014aed2c6eef02dbf60fac48d12e98ed318d89f23edee019a21d8ccbf",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "0635475c30386941aa9584c7856d580fe262af18cbd1018efd7fd0b27e630cad",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "bc14695e8404ce973517063e76ba941c3e90caa8bdd9d252001f38e3f12c6181",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.2-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "c73353d3a2fb7263a0ff280e11f4c269378f1ccef6d6d24eee3242613fd7a409",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.3",
+      "toolchainTag": "swift-6.3.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.3-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.3-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "34c2877884c08a4f11501c1839bcdd7f1586c0e3af3655cf130c863ef065841d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.3",
+      "toolchainTag": "swift-6.3.3-RELEASE",
+      "swiftSyntax": "602.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.3-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/602.0.0/swift-6.3.3-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "9dee1e6558f77ea716b6a83144bbb3cf92dcd0bada994ec91027d42682b3f5ce",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "54464d977b89d421b320840b19d6498ad6a26a16599e3e4763e37f2be46c2d9d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "d45bd6312f6de6e1f9a8b2c7de9074f482cf22e853ebf57d926fede3c584b70d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "4fffeeb5219463ae4e38466c52d70d3b10a2d5c27163524bd4af7b834fd26270",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "d7204dca1de6d3b93a3a986dc6447dc38480c47b3d57bc983771c3bcfecaa249",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "c2ca50f650cc8db156d4e5d6bbfa47b41ba6add5779b97179c731df2661c3d4e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "e76f79d4139a21b7ddc7efafe818cf2117556eba02f7570f54a161d8c7dc8df4",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "4d58f50b872c53f516be1d19c2a0259e41e1797bcdd927b764ce1b440acb9e15",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "510ceecb6dca96316b8df7cb9faf4627c33904514e28cfc6beee8e483290fa26",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "6d8dd89b265a7c12ded9cc3e2a1c28b4eda61c1e69de52c6829cbef11a4261fc",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "4bf13782405c4e85755bf3a6fdb354edc151e0c0db69f6f5f7ee99de99c0493d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "79ee0379cb08929bad574a34fac95ff08c41f5b1ed419c179b5f4fcf16fe969e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "bcc85f64411afb9472361ef560dfc8c52647ee1ae3c092d30d9921a12d3b2c56",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "048f95ee672f8f5fb7df46bd9049a84eadfdd9e56a4da882c7698e6819dad8ed",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "12c8726d00a2db5193a3a57f2d14820f3a979a4499da3019115356f2d68aff8a",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "b1c1e9599866599180d470c8a0d6bbc90793e47bd57f33de665f11b157cc80a9",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "456ff4618c74b2d36d2b223d43e39e41332bc70559c25c562753922440bcfa70",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "48cb4368a22ab14e68d0d74b82bf36617a924ca3ede2ea7c7484175cfb1ce438",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "c614f608467f52e64d05b5c76fa7c1779ebe18553ad8b94ddf03837cec5add3f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "deff36f9d1cdf8e3d00d88bfd018108b46dba448f67109a231c11c2258165fec",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "c03c89df9e8940aa35e944450345ba8e38fe1583f1d31dad9dddedf095feb5c9",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "a54687e65d0e281276c11eeb47f061a18b471dc3e4e138853f3134114941b8c4",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "9015722ed61a5712539db0cd9da9d87c0a0e9450bc80f1a920f4d0de7a0c6c61",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "28fe464ed6edd616f830c1343fd3956b2feeca2600ac91441799157d64e60c28",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.0/swift-6.3.1-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "6b5f84b60ec65ef426e9d19993fdb73096d38a1b7c71519e426252ada9ddecc4",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "5226b325cd4a098a137eba9985ecf371cf7221f994eeec6c36a13fd366eab72d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "44076b9c7b1f847a9955ca240ca21a9c00432a10983c7007cdaf6e47f3ba6920",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "c898b370261673e232f956b2ef646a42fbfd1717cef19c170aa8a739f763da1a",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "69017a4102a3dcb03b0c03e5b650090ec5e0e6b1e8d46c1455577f066b3c0738",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "885e3ad3340c0ae08c3729f98f329a447b7d53d264bd6ddf60713ef6337da68c",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "b5f02b38fca5d8e49eb451ed5636d0e6022226cfb767d51a08439fb72730a758",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "1ed839d21fff100e76422488d2c21689eb533fb862e997635ee95842c3e7f44f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "7a84bc564baa0ff35538f7f14065bf73c6a0d586424ad6ddb791d722177c1ae4",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "f8219073892c6436b41840e69906d3326406bc1e00cd1a246f15b38eeb6bb9ca",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "c3be09ceb87b37dc7b63b23eff9d837e4b71fc530b19f26ca73072d6e93d8a2f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b76e6636afb1a73495f6fb59448e9a26dc9ddaeb72d5a9955418ba30e86039b2",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "4fbd49777cd9f9ccf78c0da098139b4a9cec42db914560dae758cb6a2f2e3119",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3",
+      "toolchainTag": "swift-6.3-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "d9ba44915d88f8f1f4c5dc6ba02d823d4a654c3a75ddbad5e1aac879c3fe3c30",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "626286f2448e15f198d314643e8ba09e745ca240c37b8af535912b1fa0a95bc2",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "a282f7ca09aaf7ae137c1824d95d91ecaff31b0effafde4a471e93f9d65faaba",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "c3178143cb6deec49b6e7477f9dddc29857ef2fa93db488e936915f1af338071",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "6495e28b8e0f6e43c2683e1c812801a6d707dff8142eaab7c9186893a763f696",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "63c3f01d3275af43b3f5f64c60722589387aa913f122154196475dba9799be7b",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "fbfdf3bd66b8379bb557f28730d7574f174bad6d126ba13ced33e77604e377e6",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "0144b417456293a6fa6cc0004d15c6e0164f1b6f2b846beef8cdb442f4d536c7",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "1dd6bc103294c8187a39fe63eb696664ae260634ec2e5cbfc0ed8a1963e30f1a",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "e63a10dc9eb54b97c0ba2dd4167c5d13d72a2d7811d09d133c380583c2675196",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "efa3ec718dd650dbd30f88b8de313c39a91ee0499912bbfbdc9a74fe32fea3a7",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b87071d0bbbece19870533bf57c7673b7ee38530d495acf3b576db0aaeb3a7fc",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "695f6669ceb8d8f5659a7bbdc9f946409fc6356bbcac2ce04ff804965ab388a7",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.1",
+      "toolchainTag": "swift-6.3.1-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.1-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "92408b10c4597674c98bf9eeb4945ad76f21ea683e571870b22f8b089d4206a2",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "0a9b261613b8374c21313b3b46094ee786b1d820e1055f4166d94ea66e18d377",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "16f52f8bd0bc9d3be5f6f12847dfa00f9a2b0e10fbeecb4443f1236990f86837",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "6fd9b2a076aedb70bebafb4a99ce9c275d6f26aa395d8e5c6ef57b06e4c5235c",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "9539527c3fc3156f1f9ff3608236c0910174be9b49d5959ade89f9520a2c241c",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "eb0178db6955d40e60a2561a594fcd0ba5b0b7d0c237018c3f0a1c0fbb0803f8",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "908c73a72a930538f64f4ac7e056f5fa0eb4e62be7ec4251b70183a854be8a22",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "95dcf0e1a6c7ec63a4e57f52d4d3fbb7eead8d191e9ccb61f042ffe225a26af7",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "14de21a91021c69067e0f787763dc2deb71b8f08591449dd8252dd094e2be4ae",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "6e4bae6ff22d2c71e062e12e62317b236659d06ba4b15b66b8fad112f3fb9ad1",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "f12a285e2665181019290894f5d31b2b4960d93b5ee27804dbc9ee088dc36f73",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "192406075b6fded8be162870d5b1362a5a6e7ececd398414fef966332404ecc5",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "1d456070a558e13e2719e1d2d4f69ba69f1b35d86f95c0401a1cde977cf52e18",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.1",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.1/swift-6.3.2-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "4db936702686bb59bfb3559f1f397a5c93485386105ce06a9e6b61117a57908e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "ee6dd31d80ef4b45508b6736a5eccf7ceac0601cbc0dee89479d83b3a241b73f",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "234aab39e5714e0fe86a8de8fca0c644c5f817ed0df3d7093d36d08bd73295b0",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "fac50236d532bde96d562a04352d050f0922f8b92aa6e8c2d4b069abe920eff6",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "7dc43815086851f6c19cbe715bda66030a001de4ab081a6837cce5e387436d17",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b8fc283c2328c5bb35f38f99338833a816d8558e1f812de83d0f3d5ea8c993e5",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "697ef41043582a53d0558b75b302993c429a43532c3b07a2026f20dae2e4f655",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "8f672b9e73de84df74321f970b2a0255098012aa5a4c4607ad8cb70d8e449aad",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "amazonlinux2_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-amazonlinux2_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-amazonlinux2_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "6927f75331de57ee5a4ccf1921fec442a82e146c49fcbd8d55e4a6c72f95c24d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "amazonlinux2_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-amazonlinux2_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-amazonlinux2_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "03266ab129d4cb971988f3457d93ad173b2df897af9193c45eafc6a3b87f08e9",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "926ebfe02912d8e4e1ef31185347745bcc1ff7ab16d5e5f944b8c3a1ff64c9d3",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b1ab8d728223af42a62533d416aa6b9c20ce6688ae13a685aecb89b20962853e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "43bf1a901579634b297188146fea1a2d0f6f126f78a9e2a4ae5dfa56c0aae984",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.2",
+      "toolchainTag": "swift-6.3.2-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.2-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "2022b691355c8e4072ce3e5094b599906578b935a9791950d38b2a3abbe2fc63",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.3",
+      "toolchainTag": "swift-6.3.3-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.3-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.3-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "44ff6d31956e4943880bcb6366f30759788a4a1923dada6ee57833f4ab71f5b6",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.3.3",
+      "toolchainTag": "swift-6.3.3-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.3-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.3.3-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "cb256bf5542404b2b07894dceb88c91997f1f8eb4e6b8ae7476b60c7c26bb437",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "9c21f50f794d7ca310a51e0574f471a19efb2b9655fab2618159963cf7617ebd",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "54de7562a6ee0010e12ee67b977ae38439e5cab481dccdcfdff1a94895d775fe",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "a4f6a0d49982cbd3739552fc60a0125f43a21de6c48bc78d70f699cb3cccae35",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "9480fe1ec91cca1f049929461805862ba805925df61d8959b809380f27e16616",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "fb57e9b5fd4ba4f1bd07d035b51f70b59304f47f5a9080fb40d496138e994fe3",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "39af534bda939c3a4ef24ce15d89908038ad34a4b2ada730f4537593f19cba2e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "887d532085a4d99935239dc69f03e0fae579c0a0bce73a122106c8802af6a6e5",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "34ce2e3bf90f21fb1a823c0c3939d516716dd009df140b133ef61ed119b3bb9d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "75d47a8f3322cbd66c8671cee948221c7e2bdae9a0261981756f073b50e09ea1",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "e42bc0de70d3e85125eadeafee73ea12b48c8b46a90179dfd2bd8e74204866c6",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.0-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "02dc9a75678238ac83cc88d26d836f19d4758dd30e29f15fa4962e4af978f299",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.1",
+      "toolchainTag": "swift-6.4.1-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.1-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.1-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "5229d9d768e8f51c892180834b70d9f281b54db9b499409d56f00c8a9cf8da6d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.1",
+      "toolchainTag": "swift-6.4.1-RELEASE",
+      "swiftSyntax": "603.0.2",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.1-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/603.0.2/swift-6.4.1-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "e3f1b104f47a1fbb481d8ac7113edccfa4cf80abc66c499bfb6787cc3c089634",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "macos_universal",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-macos_universal.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-macos_universal-MacroSupport.zip",
+      "archiveSHA256": "308252be2369a3d8f8cef297c9374505eb6314d3d5cefda8d6da5c59975dd7e0",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "8b6059e21c41ae71d68fe55626982a1300780cb80e36d2da881a93220c73f7d2",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "e5468a5e316e299209add63c218b97614e3d7dd33466ab81bd1238e1b2a1b241",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "ubuntu_noble_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_noble_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_noble_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "e736aa39432fd55b63bbd2d6ce89f78703f59f982baab69ea924899943c1b288",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "ubuntu_noble_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_noble_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_noble_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "037e266fe295ff5153499a2aa0bc67e51c584bcbbf74de681fa7dc18a8ad205e",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "ubuntu_jammy_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_jammy_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_jammy_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "ed131c3b517efa291865c8f3cc695701fe4893c3a368e69d2a1e240e9591bcba",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "ubuntu_jammy_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_jammy_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-ubuntu_jammy_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "fa80d8d510e218ce087ba22c7a008035d8f47ed7a869cb5e8d893d902b52df73",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "rhel_ubi9_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-rhel_ubi9_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-rhel_ubi9_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "f46fcec1df602dc07891b40e5c7dafcd695181484082e50b0d8ca623481133c8",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "rhel_ubi9_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-rhel_ubi9_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-rhel_ubi9_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "5d171d96db60fcb3a4184784a634e3f9be5bd88fe8774348fbe3f1cf1ead4a2b",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "debian_12_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-debian_12_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-debian_12_x86_64-MacroSupport.tar.gz",
+      "archiveSHA256": "82662e9b4493dd8662169ecc0e8cef04a8e6c80da77812f98fb0a31669f5cceb",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.0",
+      "toolchainTag": "swift-6.4.0-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "debian_12_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-debian_12_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.0-RELEASE-debian_12_aarch64-MacroSupport.tar.gz",
+      "archiveSHA256": "b85845238684b577e31dbe30f0b12a1871030aaae53f78f024331235ce93650d",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.1",
+      "toolchainTag": "swift-6.4.1-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "windows_x86_64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.1-RELEASE-windows_x86_64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.1-RELEASE-windows_x86_64-MacroSupport.zip",
+      "archiveSHA256": "adc91feba3a75ded426d78ac34c9b08c985eb1981334fd4bcd1894fae9571da9",
+      "library": "MacroSupport"
+    },
+    {
+      "swift": "6.4.1",
+      "toolchainTag": "swift-6.4.1-RELEASE",
+      "swiftSyntax": "604.0.0",
+      "platform": "windows_aarch64",
+      "manifestURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.1-RELEASE-windows_aarch64.json",
+      "archiveURL": "https://download.swift.org/prebuilts/swift-syntax/604.0.0/swift-6.4.1-RELEASE-windows_aarch64-MacroSupport.zip",
+      "archiveSHA256": "61e736f536c0d9c1b65081ff5f8dca9ef746f83f77d796813ed90cfe4055b86c",
+      "library": "MacroSupport"
+    }
+  ]
+}

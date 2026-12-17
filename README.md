@@ -28,6 +28,22 @@ Scripts/list-swift-syntax-prebuilts.sh --check --swift 6.4.3 --syntax 604.0.0 --
 `--check` exits with 1 when a combination has no prebuilt, so a build script can decide what to do. `--help` lists all
 options.
 
+## The current list
+
+A workflow runs once a day and keeps two files up to date:
+
+- [data/swift-org-prebuilts.md](data/swift-org-prebuilts.md): which Swift release has a prebuilt for which swift-syntax
+  version and platform, as a table.
+- [data/swift-org-prebuilts.json](data/swift-org-prebuilts.json): one entry per prebuilt with the Swift release, the
+  toolchain tag, the swift-syntax version, the platform, the links to the manifest and the archive, and the archive's
+  SHA-256.
+
+The JSON has a stable address for tools:
+`https://raw.githubusercontent.com/fireblade-engine/swift-syntax-prebuilts/main/data/swift-org-prebuilts.json`
+
+Known limit: the list covers the address scheme SwiftPM uses from Swift 6.3 on. Swift 6.1 and 6.2 look prebuilts up
+differently and are not covered yet.
+
 ## Status
 
 This repository is being set up. Building and publishing the prebuilts is not in place yet.
