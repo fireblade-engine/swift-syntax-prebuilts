@@ -2,8 +2,13 @@
 # List which swift-syntax prebuilts swift.org publishes, per Swift release,
 # swift-syntax version and platform.
 #
-# SwiftPM fetches   https://download.swift.org/prebuilts/swift-syntax/<ss>/<tag>-<platform>.json
-# There is no directory listing, so every combination is probed with HTTP HEAD.
+# SwiftPM fetches, below https://download.swift.org/prebuilts/swift-syntax/<ss>/ :
+#   Swift 6.3 and later   <tag>-<platform>.json          one manifest per platform
+#   Swift 6.2.x           <tag>-manifest.json            one manifest, platforms listed inside
+#   Swift 6.1.x           6.1-manifest.json              one manifest for all 6.1 releases, platforms inside
+# (Sources/Workspace/Workspace+Prebuilts.swift on release/6.1, release/6.2 and release/6.3.)
+# There is no directory listing, so every combination is probed: with HTTP HEAD for the per-platform
+# manifests, by reading the manifest for the two older schemes.
 # Missing files answer 404, or 302 to swift.org/404.html (hence curl -L). A 404 makes SwiftPM silently build swift-syntax from source.
 #
 # Sources of the inputs:
@@ -23,7 +28,7 @@ BASE=https://download.swift.org/prebuilts/swift-syntax
 RELEASES_URL=https://www.swift.org/api/v1/install/releases.json
 SYNTAX_REPO=https://github.com/swiftlang/swift-syntax.git
 UA="swift-syntax-prebuilt-lister/1.0"
-PLATFORMS="macos_universal windows_x86_64 windows_aarch64
+PLATFORMS="macos_universal macos_aarch64 macos_x86_64 windows_x86_64 windows_aarch64
 ubuntu_noble_x86_64 ubuntu_noble_aarch64 ubuntu_jammy_x86_64 ubuntu_jammy_aarch64
 ubuntu_focal_x86_64 ubuntu_focal_aarch64 fedora_39_x86_64 fedora_39_aarch64
 amazonlinux2_x86_64 amazonlinux2_aarch64 rhel_ubi9_x86_64 rhel_ubi9_aarch64
@@ -73,9 +78,38 @@ probe() {
   echo error
 }
 
+# probe_listed <manifest url> <platform>: for the Swift 6.1 and 6.2 schemes, where one manifest lists its
+# platforms. Prints found|missing|error.
+probe_listed() {
+  local url=$1 platform=$2 body code attempt
+  for attempt in 1 2 3 4; do
+    body=$(curl -s -w '\n%{http_code}' --connect-timeout 10 --max-time 30 -A "$UA" -L --max-redirs 3 \
+      "$url" 2>/dev/null) || body=$'\n000'
+    code=${body##*$'\n'}
+    case $code in
+      200)
+        if printf '%s' "${body%$'\n'*}" | jq -e --arg p "$platform" \
+            '[.manifest.libraries[].artifacts[]?.platform] | index($p) != null' >/dev/null 2>&1; then
+          echo found
+        else
+          echo missing
+        fi
+        return ;;
+      404) echo missing; return ;;
+    esac
+    [ "$attempt" -lt 4 ] && sleep "$attempt"
+  done
+  echo error
+}
+
 # Hidden worker mode used by xargs: <syntax> <swift label> <platform> <name>
 if [ "${1:-}" = --probe ]; then
-  printf '%s\t%s\t%s\t%s\n' "$2" "$3" "$4" "$(probe "$BASE/$2/$5-$4.json")"
+  case $3 in
+    6.1|6.1.*) status=$(probe_listed "$BASE/$2/6.1-manifest.json" "$4") ;;
+    6.2|6.2.*) status=$(probe_listed "$BASE/$2/$5-manifest.json" "$4") ;;
+    *) status=$(probe "$BASE/$2/$5-$4.json") ;;
+  esac
+  printf '%s\t%s\t%s\t%s\n' "$2" "$3" "$4" "$status"
   exit 0
 fi
 
@@ -88,6 +122,15 @@ self_test() {
 found 604.0.0/swift-6.4.1-RELEASE-windows_x86_64.json
 found 603.0.1/swift-6.3.2-RELEASE-ubuntu_noble_x86_64.json
 missing 604.0.0/swift-6.4.3-RELEASE-windows_x86_64.json
+EOF
+  # The older schemes, through the worker: <want> <syntax> <swift> <platform> <tag>
+  while read -r want ss swift platform tag; do
+    got=$("$SELF" --probe "$ss" "$swift" "$platform" "$tag" | cut -f4)
+    [ "$got" = "$want" ] || { echo "FAIL $ss Swift $swift $platform: expected $want, got $got" >&2; fail=1; }
+  done <<'EOF'
+found 602.0.0 6.2.4 ubuntu_noble_x86_64 swift-6.2.4-RELEASE
+missing 602.0.0 6.2.4 macos_universal swift-6.2.4-RELEASE
+found 600.0.1 6.1.2 macos_aarch64 swift-6.1.2-RELEASE
 EOF
   [ $fail = 0 ] && echo "self-test ok" >&2
   return $fail
