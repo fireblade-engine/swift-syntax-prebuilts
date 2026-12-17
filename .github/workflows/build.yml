@@ -1,5 +1,6 @@
 # Builds swift-syntax as a SwiftPM prebuilt for one Swift release on Linux and Windows, proves that SwiftPM
-# uses it, and on request publishes it as assets of the release "swift-syntax/<version>".
+# uses it, and on request publishes each as its own immutable release, tagged
+# "<toolchain tag>-<platform>/swift-syntax/<version>".
 name: Build prebuilts
 
 on:
@@ -12,7 +13,7 @@ on:
         description: 'swift-syntax version, e.g. 604.0.0'
         required: true
       publish:
-        description: 'Publish to the release swift-syntax/<version>'
+        description: 'Publish each prebuilt as a release'
         type: boolean
         default: false
   pull_request:
@@ -124,33 +125,37 @@ jobs:
         with:
           path: out
           merge-multiple: true
-      # SwiftPM asks for <download url>/swift-syntax/<version>/<file>. A release tagged swift-syntax/<version>
-      # serves its assets at exactly that address below .../releases/download.
-      - name: Upload to the release
+      # SwiftPM asks for <download url>/swift-syntax/<version>/<file>. With one release per prebuilt, tagged
+      # <toolchain tag>-<platform>/swift-syntax/<version>, the download url is
+      # .../releases/download/<toolchain tag>-<platform>. Releases are immutable: an existing one is left alone.
+      - name: Release each prebuilt
         run: |
-          tag="swift-syntax/$SYNTAX"
-          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
-              --title "swift-syntax $SYNTAX" \
-              --notes "Prebuilt swift-syntax $SYNTAX for SwiftPM macros. One manifest (.json) and one archive per Swift toolchain and platform."
-          fi
-          # A published file is never replaced: clients may hold its checksum.
-          published=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name')
-          find out -type f | sort | while read -r file; do
-            if grep -qxF "$(basename "$file")" <<<"$published"; then
-              echo "already published, left as is: $(basename "$file")"
-            else
-              gh release upload "$tag" "$file" --repo "$GITHUB_REPOSITORY"
+          find out -type f | sort
+          find out -type f -name '*.json' | sort | while read -r manifest; do
+            name=$(basename "$manifest" .json)
+            tag="$name/swift-syntax/$SYNTAX"
+            if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              echo "already released, left as is: $tag"
+              continue
             fi
+            # gh uploads the files to a draft and publishes it only when all are there.
+            gh release create "$tag" "$manifest" "$(dirname "$manifest")/$name"-MacroSupport.* \
+              --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --title "swift-syntax $SYNTAX for $name" \
+              --notes "Prebuilt swift-syntax $SYNTAX for SwiftPM macros. Pass \`--experimental-prebuilts-download-url https://github.com/$GITHUB_REPOSITORY/releases/download/$name\` and \`--experimental-prebuilts-root-cert certs/root.cer\` to SwiftPM."
           done
 
   verify-release:
-    name: Verify the release (${{ matrix.os }})
+    name: Verify the release (${{ matrix.platform }})
     needs: publish
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-latest, windows-latest ]
+        include:
+          - os: ubuntu-latest
+            platform: ubuntu_noble_x86_64
+          - os: windows-latest
+            platform: windows_x86_64
     runs-on: ${{ matrix.os }}
     container: ${{ matrix.os == 'ubuntu-latest' && format('swift:{0}-noble', inputs.swift) || '' }}
     timeout-minutes: 30
@@ -165,4 +170,4 @@ jobs:
           swift-version: swift-${{ inputs.swift }}-release
           swift-build: ${{ inputs.swift }}-RELEASE
       - name: Verify
-        run: Scripts/verify-prebuilt.sh "$SYNTAX" "https://github.com/$GITHUB_REPOSITORY/releases/download" certs/root.cer
+        run: Scripts/verify-prebuilt.sh "$SYNTAX" "https://github.com/$GITHUB_REPOSITORY/releases/download/swift-${{ inputs.swift }}-RELEASE-${{ matrix.platform }}" certs/root.cer

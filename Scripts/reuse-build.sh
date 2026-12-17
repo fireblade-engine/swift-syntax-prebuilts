@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Usage: reuse-build.sh <artifact name> <output dir> <swift-syntax version> <manifest file> <archive file>
 # Makes sure a prebuilt is built once. In this order:
-#   1. Already in the release swift-syntax/<version>: takes the published files. A published prebuilt never changes.
+#   1. Already released (tag <manifest name without .json>/swift-syntax/<version>): takes the published files.
+#      Releases are immutable.
 #   2. A workflow artifact of that name from an earlier run of this repository: takes the newest.
 #   3. Neither: the caller builds.
 # <output dir> receives <version>/<files>. Sets the step outputs name and found (true or false).
@@ -11,7 +12,7 @@ set -euo pipefail
 name=$1 out=$2 version=$3 manifest=$4 archive=$5
 echo "name=$name" >>"$GITHUB_OUTPUT"
 
-release="https://github.com/$GITHUB_REPOSITORY/releases/download/swift-syntax/$version"
+release="https://github.com/$GITHUB_REPOSITORY/releases/download/${manifest%.json}/swift-syntax/$version"
 mkdir -p "$out/$version"
 if curl -sfL -o "$out/$version/$manifest" "$release/$manifest" \
     && curl -sfL -o "$out/$version/$archive" "$release/$archive"; then
