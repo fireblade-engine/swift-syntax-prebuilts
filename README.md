@@ -30,16 +30,16 @@ options.
 
 ## The current list
 
-A workflow runs once a day and keeps two files up to date:
+A workflow runs once a day and keeps two files up to date, on the branch `data`:
 
-- [data/swift-org-prebuilts.md](data/swift-org-prebuilts.md): which Swift release has a prebuilt for which swift-syntax
+- [swift-org-prebuilts.md](https://github.com/fireblade-engine/swift-syntax-prebuilts/blob/data/swift-org-prebuilts.md): which Swift release has a prebuilt for which swift-syntax
   version and platform, as a table.
-- [data/swift-org-prebuilts.json](data/swift-org-prebuilts.json): one entry per prebuilt with the Swift release, the
+- [swift-org-prebuilts.json](https://github.com/fireblade-engine/swift-syntax-prebuilts/blob/data/swift-org-prebuilts.json): one entry per prebuilt with the Swift release, the
   toolchain tag, the swift-syntax version, the platform, the links to the manifest and the archive, and the archive's
   SHA-256.
 
 The JSON has a stable address for tools:
-`https://raw.githubusercontent.com/fireblade-engine/swift-syntax-prebuilts/main/data/swift-org-prebuilts.json`
+`https://raw.githubusercontent.com/fireblade-engine/swift-syntax-prebuilts/data/swift-org-prebuilts.json`
 
 SwiftPM changed where it looks twice: Swift 6.1 uses one manifest for all 6.1 releases, Swift 6.2 one manifest per
 release, Swift 6.3 and later one manifest per release and platform. The list covers all three.

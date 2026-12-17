@@ -1,4 +1,4 @@
-# Keeps data/swift-org-prebuilts.{json,md} in step with what swift.org publishes.
+# Keeps swift-org-prebuilts.{json,md} on the branch "data" in step with what swift.org publishes.
 name: Official prebuilts list
 
 on:
@@ -26,21 +26,30 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Generate
-        run: Scripts/update-official-prebuilts.sh data
+        run: Scripts/update-official-prebuilts.sh list
+
+      # The list lives on the branch "data", so that main takes changes through pull requests only.
+      - uses: actions/checkout@v7
+        with:
+          ref: data
+          path: published
 
       - name: Show changes
-        run: git status --short data && git diff --stat data
+        run: |
+          cp list/swift-org-prebuilts.json list/swift-org-prebuilts.md published/
+          git -C published status --short
 
-      # Pull requests only prove that the list can be generated; main keeps the published copy.
+      # Pull requests only prove that the list can be generated.
       - name: Commit
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        working-directory: published
         run: |
-          if git diff --quiet data && [ -z "$(git status --porcelain data)" ]; then
+          if [ -z "$(git status --porcelain)" ]; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/swift-org-prebuilts.json data/swift-org-prebuilts.md
+          git add swift-org-prebuilts.json swift-org-prebuilts.md
           git commit -m "Update the list of swift.org's swift-syntax prebuilts"
           git push
