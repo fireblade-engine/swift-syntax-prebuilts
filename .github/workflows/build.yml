@@ -20,11 +20,13 @@ on:
       - 'Scripts/build-prebuilt.sh'
       - 'Scripts/verify-prebuilt.sh'
       - 'Scripts/sign_manifest.py'
+      - 'Scripts/reuse-build.sh'
       - 'certs/**'
       - '.github/workflows/build.yml'
 
 permissions:
   contents: read
+  actions: read
 
 env:
   SYNTAX: ${{ inputs.swift-syntax || '604.0.0' }}
@@ -38,8 +40,17 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install tools
-        run: apt-get update && apt-get install -y jq python3 openssl
+        run: apt-get update && apt-get install -y jq python3 openssl curl unzip
+      - name: Reuse an earlier build
+        id: reuse
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # One name per platform, toolchain, swift-syntax version and build recipe.
+          NAME: prebuilt-ubuntu_noble_x86_64-swift-${{ inputs.swift || '6.4.3' }}-syntax-${{ inputs.swift-syntax || '604.0.0' }}-${{ hashFiles('Scripts/build-prebuilt.sh', 'Scripts/sign_manifest.py', 'certs/**') }}
+        run: Scripts/reuse-build.sh "$NAME" out/swift-syntax
       - name: Build and sign
+        if: steps.reuse.outputs.found != 'true'
         shell: bash
         env:
           SIGNING_KEY: ${{ secrets.PREBUILT_SIGNING_KEY }}
@@ -52,10 +63,11 @@ jobs:
         run: Scripts/verify-prebuilt.sh "$SYNTAX" "file://$PWD/out" certs/root.cer
       - uses: actions/upload-artifact@v7
         with:
-          name: prebuilt-linux
+          name: ${{ steps.reuse.outputs.name }}
           path: out/swift-syntax
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 90
+          overwrite: true
 
   windows:
     name: Windows (Swift ${{ inputs.swift || '6.4.3' }})
@@ -70,7 +82,15 @@ jobs:
         with:
           swift-version: swift-${{ inputs.swift || '6.4.3' }}-release
           swift-build: ${{ inputs.swift || '6.4.3' }}-RELEASE
+      - name: Reuse an earlier build
+        id: reuse
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # One name per platform, toolchain, swift-syntax version and build recipe.
+          NAME: prebuilt-windows_x86_64-swift-${{ inputs.swift || '6.4.3' }}-syntax-${{ inputs.swift-syntax || '604.0.0' }}-${{ hashFiles('Scripts/build-prebuilt.sh', 'Scripts/sign_manifest.py', 'certs/**') }}
+        run: Scripts/reuse-build.sh "$NAME" out/swift-syntax
       - name: Build and sign
+        if: steps.reuse.outputs.found != 'true'
         env:
           SIGNING_KEY: ${{ secrets.PREBUILT_SIGNING_KEY }}
         run: |
@@ -81,10 +101,11 @@ jobs:
         run: Scripts/verify-prebuilt.sh "$SYNTAX" "file:///$(cygpath -m "$PWD/out")" certs/root.cer
       - uses: actions/upload-artifact@v7
         with:
-          name: prebuilt-windows
+          name: ${{ steps.reuse.outputs.name }}
           path: out/swift-syntax
           if-no-files-found: error
-          retention-days: 3
+          retention-days: 90
+          overwrite: true
 
   publish:
     name: Publish
