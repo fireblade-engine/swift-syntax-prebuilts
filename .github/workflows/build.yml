@@ -1,0 +1,138 @@
+# Builds swift-syntax as a SwiftPM prebuilt for one Swift release on Linux and Windows, proves that SwiftPM
+# uses it, and on request publishes it as assets of the release "swift-syntax/<version>".
+name: Build prebuilts
+
+on:
+  workflow_dispatch:
+    inputs:
+      swift:
+        description: 'Swift release, as in the toolchain tag: 6.4.3 (or 6.4 for 6.4.0)'
+        required: true
+      swift-syntax:
+        description: 'swift-syntax version, e.g. 604.0.0'
+        required: true
+      publish:
+        description: 'Publish to the release swift-syntax/<version>'
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - 'Scripts/build-prebuilt.sh'
+      - 'Scripts/verify-prebuilt.sh'
+      - 'Scripts/sign_manifest.py'
+      - 'certs/**'
+      - '.github/workflows/build.yml'
+
+permissions:
+  contents: read
+
+env:
+  SYNTAX: ${{ inputs.swift-syntax || '604.0.0' }}
+
+jobs:
+  linux:
+    name: Linux (Swift ${{ inputs.swift || '6.4.3' }})
+    runs-on: ubuntu-latest
+    container: swift:${{ inputs.swift || '6.4.3' }}-noble
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install tools
+        run: apt-get update && apt-get install -y jq python3 openssl
+      - name: Build and sign
+        shell: bash
+        env:
+          SIGNING_KEY: ${{ secrets.PREBUILT_SIGNING_KEY }}
+        run: |
+          key=$(mktemp); printf '%s\n' "$SIGNING_KEY" >"$key"
+          Scripts/build-prebuilt.sh "$SYNTAX" out "$key" certs/leaf.cer certs/root.cer
+          rm -f "$key"
+      - name: Verify
+        shell: bash
+        run: Scripts/verify-prebuilt.sh "$SYNTAX" "file://$PWD/out" certs/root.cer
+      - uses: actions/upload-artifact@v7
+        with:
+          name: prebuilt-linux
+          path: out/swift-syntax
+          if-no-files-found: error
+          retention-days: 3
+
+  windows:
+    name: Windows (Swift ${{ inputs.swift || '6.4.3' }})
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: compnerd/gha-setup-swift@main
+        with:
+          swift-version: swift-${{ inputs.swift || '6.4.3' }}-release
+          swift-build: ${{ inputs.swift || '6.4.3' }}-RELEASE
+      - name: Build and sign
+        env:
+          SIGNING_KEY: ${{ secrets.PREBUILT_SIGNING_KEY }}
+        run: |
+          key=$(mktemp); printf '%s\n' "$SIGNING_KEY" >"$key"
+          Scripts/build-prebuilt.sh "$SYNTAX" out "$key" certs/leaf.cer certs/root.cer
+          rm -f "$key"
+      - name: Verify
+        run: Scripts/verify-prebuilt.sh "$SYNTAX" "file:///$(cygpath -m "$PWD/out")" certs/root.cer
+      - uses: actions/upload-artifact@v7
+        with:
+          name: prebuilt-windows
+          path: out/swift-syntax
+          if-no-files-found: error
+          retention-days: 3
+
+  publish:
+    name: Publish
+    if: github.event_name == 'workflow_dispatch' && inputs.publish
+    needs: [ linux, windows ]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          path: out
+          merge-multiple: true
+      # SwiftPM asks for <download url>/swift-syntax/<version>/<file>. A release tagged swift-syntax/<version>
+      # serves its assets at exactly that address below .../releases/download.
+      - name: Upload to the release
+        run: |
+          tag="swift-syntax/$SYNTAX"
+          if ! gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --title "swift-syntax $SYNTAX" \
+              --notes "Prebuilt swift-syntax $SYNTAX for SwiftPM macros. One manifest (.json) and one archive per Swift toolchain and platform."
+          fi
+          find out -type f | sort
+          find out -type f -print0 | xargs -0 gh release upload "$tag" --repo "$GITHUB_REPOSITORY" --clobber
+
+  verify-release:
+    name: Verify the release (${{ matrix.os }})
+    needs: publish
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ ubuntu-latest, windows-latest ]
+    runs-on: ${{ matrix.os }}
+    container: ${{ matrix.os == 'ubuntu-latest' && format('swift:{0}-noble', inputs.swift) || '' }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - if: matrix.os == 'windows-latest'
+        uses: compnerd/gha-setup-swift@main
+        with:
+          swift-version: swift-${{ inputs.swift }}-release
+          swift-build: ${{ inputs.swift }}-RELEASE
+      - name: Verify
+        run: Scripts/verify-prebuilt.sh "$SYNTAX" "https://github.com/$GITHUB_REPOSITORY/releases/download" certs/root.cer
