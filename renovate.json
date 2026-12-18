@@ -1,19 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended"
+    "local>fireblade-engine/renovate-config"
   ],
   "baseBranchPatterns": [
     "main"
-  ],
-  "semanticCommits": "disabled",
-  "labels": [
-    "dependencies"
-  ],
-  "suppressNotifications": [
-    "prIgnoreNotification",
-    "prEditedNotification",
-    "branchAutomergeFailure"
   ],
   "customManagers": [
     {
