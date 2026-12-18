@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "local>fireblade-engine/renovate-config"
+  ],
+  "baseBranchPatterns": [
+    "main"
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Swift toolchain default in build.yml (inputs.swift || '<version>'), which the github-actions manager cannot read inside an expression; swift.org release tags are swift-X.Y.Z-RELEASE",
+      "managerFilePatterns": [
+        "/^\\.github/workflows/build\\.yml$/"
+      ],
+      "matchStrings": [
+        "inputs\\.swift \\|\\| '(?<currentValue>[0-9.]+)'"
+      ],
+      "depNameTemplate": "swiftlang/swift",
+      "datasourceTemplate": "github-tags",
+      "extractVersionTemplate": "^swift-(?<version>[0-9.]+)-RELEASE$"
+    }
+  ]
+}
